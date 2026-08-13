@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ink: #14110F;
+  --ink-soft: #1D1914;
+  --panel: #211B15;
+  --sand: #F2E8D5;
+  --sand-dim: #B8AC93;
+  --coral: #FF6B4A;
+  --gold: #FFB84D;
+  --dusk: #6B4984;
+  --palm: #2E5138;
+  --border: rgba(242,232,213,0.12);
+  --radius: 20px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--ink);
+  color: var(--sand);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 900px 500px at 15% -10%, rgba(107,73,132,0.35), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 100% 0%, rgba(255,107,74,0.18), transparent 55%);
+  background-attachment: fixed;
+}
+
+a { color: inherit; }
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.mono { font-family: 'JetBrains Mono', monospace; }
+.display { font-family: 'Archivo Black', sans-serif; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
